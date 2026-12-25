@@ -27,3 +27,5 @@ librosa
 
 resemblyzer
 webrtcvad-wheels
+
+soundfile
