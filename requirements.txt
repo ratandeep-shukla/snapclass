@@ -4,6 +4,7 @@ streamlit
 # Data processing
 numpy
 pandas
+scipy
 scikit-learn
 
 # Computer vision and face recognition
